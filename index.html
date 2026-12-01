@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#10151b">
+    <title>Cyber Assault — Banc d’essai</title>
+    <script type="module" crossorigin src="/cyber-assault-jeu/assets/index-BKeOnS6C.js"></script>
+    <link rel="stylesheet" crossorigin href="/cyber-assault-jeu/assets/index-B3e0tRRC.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">Banc d’essai physique</p>
+          <h1>Cyber <span>Assault</span></h1>
+        </div>
+        <button type="button" class="secondary" id="pause" disabled>Pause</button>
+      </header>
+
+      <div class="bench-grid">
+        <section id="viewport" class="viewport" aria-label="Plateau de flipper en 3D">
+          <p id="status" role="status">Initialisation du moteur 3D et de la physique…</p>
+        </section>
+
+        <section class="console" aria-label="Commandes du banc d’essai">
+          <dl class="telemetry">
+            <div><dt>Vitesse</dt><dd id="speed">0,00 <span>m/s</span></dd></div>
+            <div><dt>Maximum</dt><dd id="peak">0,00 <span>m/s</span></dd></div>
+            <div><dt>Charge</dt><dd id="charge">0 <span>%</span></dd></div>
+          </dl>
+
+          <div class="commands" aria-label="Commandes de jeu">
+            <button type="button" class="control" data-control="left" disabled>
+              <span>Batteur gauche</span><kbd aria-label="Flèche gauche">←</kbd>
+            </button>
+            <button type="button" class="control launch" data-control="launch" disabled>
+              <span>Lance-bille</span><kbd>Espace</kbd>
+            </button>
+            <button type="button" class="control" data-control="right" disabled>
+              <span>Batteur droit</span><kbd aria-label="Flèche droite">→</kbd>
+            </button>
+          </div>
+          <div class="toolbar">
+            <p>Maintiens le lance-bille, puis relâche.</p>
+            <button type="button" class="secondary" id="reload" disabled>Recharger <kbd>R</kbd></button>
+          </div>
+
+          <details id="diagnostics" class="diagnostics">
+            <summary>Débogage physique</summary>
+            <fieldset id="debug-controls" disabled>
+              <label class="checkbox"><input type="checkbox" id="collisions"> Afficher les collisions</label>
+              <div id="sliders" class="sliders"></div>
+              <button type="button" id="defaults" class="secondary">Rétablir les réglages</button>
+
+              <fieldset class="scenarios">
+                <legend>Essais de bille</legend>
+                <div>
+                  <button type="button" class="secondary" data-scenario="left">Batteur gauche</button>
+                  <button type="button" class="secondary" data-scenario="right">Batteur droit</button>
+                  <button type="button" class="secondary" data-scenario="bounce">Chute et rebond</button>
+                  <button type="button" class="secondary" data-scenario="speed">Paroi à 15 m/s</button>
+                </div>
+              </fieldset>
+            </fieldset>
+          </details>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
