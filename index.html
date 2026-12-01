@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#10151b">
     <title>Cyber Assault — Banc d’essai</title>
-    <script type="module" crossorigin src="/cyber-assault-jeu/assets/index-BKeOnS6C.js"></script>
-    <link rel="stylesheet" crossorigin href="/cyber-assault-jeu/assets/index-B3e0tRRC.css">
+    <script type="module" crossorigin src="/cyber-assault-jeu/assets/index-CeOUXur0.js"></script>
+    <link rel="stylesheet" crossorigin href="/cyber-assault-jeu/assets/index-DRSA5IRK.css">
   </head>
   <body>
     <main class="shell">
       <header class="masthead">
         <div>
-          <p class="eyebrow">Banc d’essai physique</p>
+          <p class="eyebrow">Prototype du plateau</p>
           <h1>Cyber <span>Assault</span></h1>
         </div>
         <button type="button" class="secondary" id="pause" disabled>Pause</button>
@@ -29,6 +29,7 @@
             <div><dt>Maximum</dt><dd id="peak">0,00 <span>m/s</span></dd></div>
             <div><dt>Charge</dt><dd id="charge">0 <span>%</span></dd></div>
           </dl>
+          <p id="activity" class="activity" aria-live="polite">Aucun impact ni parcours pour le moment.</p>
 
           <div class="commands" aria-label="Commandes de jeu">
             <button type="button" class="control" data-control="left" disabled>
@@ -60,6 +61,10 @@
                   <button type="button" class="secondary" data-scenario="right">Batteur droit</button>
                   <button type="button" class="secondary" data-scenario="bounce">Chute et rebond</button>
                   <button type="button" class="secondary" data-scenario="speed">Paroi à 15 m/s</button>
+                  <button type="button" class="secondary" data-scenario="ramp-left">Rampe gauche</button>
+                  <button type="button" class="secondary" data-scenario="ramp-right">Rampe droite</button>
+                  <button type="button" class="secondary" data-scenario="bumper">Réacteur gauche</button>
+                  <button type="button" class="secondary" data-scenario="target">Cible centrale</button>
                 </div>
               </fieldset>
             </fieldset>
