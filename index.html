@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#0b1016">
     <title>Cyber Assault — Flipper 3D</title>
-    <script type="module" crossorigin src="/cyber-assault-jeu/assets/index-BY97nLAP.js"></script>
-    <link rel="stylesheet" crossorigin href="/cyber-assault-jeu/assets/index-BUrugjLL.css">
+    <script type="module" crossorigin src="/cyber-assault-jeu/assets/index-DupR_3mP.js"></script>
+    <link rel="stylesheet" crossorigin href="/cyber-assault-jeu/assets/index-61uRFObI.css">
   </head>
   <body>
     <main class="shell">
@@ -49,8 +49,34 @@
           </div>
           <div class="toolbar">
             <p id="control-hint">Maintiens le lance-bille, puis relâche.</p>
+            <button type="button" class="secondary" id="nudge" disabled>Secouer <kbd>N</kbd></button>
             <button type="button" class="secondary" id="reload" disabled>Nouvelle partie <kbd>R</kbd></button>
           </div>
+
+          <details class="settings" id="settings">
+            <summary>Options</summary>
+            <div class="settings-controls">
+              <label class="checkbox"><input type="checkbox" id="reduced-effects"> Effets visuels réduits</label>
+              <label class="quality-label" for="quality">Qualité graphique
+                <select id="quality">
+                  <option value="auto">Automatique</option>
+                  <option value="low">Économie</option>
+                  <option value="medium">Équilibrée</option>
+                  <option value="high">Élevée</option>
+                </select>
+              </label>
+              <label class="volume-label" for="volume">Volume <input type="range" id="volume" min="0" max="100" step="1" value="65"></label>
+              <label class="checkbox"><input type="checkbox" id="mute"> Couper le son</label>
+              <button type="button" class="secondary" id="motion" aria-pressed="false">Activer le mouvement de l’appareil</button>
+              <p class="motion-status" id="motion-status" role="status" hidden></p>
+            </div>
+          </details>
+
+          <details class="settings" id="records">
+            <summary>Records locaux</summary>
+            <p id="records-empty" class="record-empty">Aucune partie enregistrée.</p>
+            <ol id="record-list" class="record-list" hidden></ol>
+          </details>
 
           <details id="diagnostics" class="diagnostics">
             <summary>Débogage physique</summary>
